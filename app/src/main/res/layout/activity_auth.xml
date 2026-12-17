@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:src="@drawable/brevo_city_background"/>
+    <View android:layout_width="match_parent" android:layout_height="match_parent" android:background="#55000000"/>
+
+    <LinearLayout android:layout_width="430dp" android:layout_height="wrap_content" android:background="@drawable/sp_card" android:orientation="vertical" android:padding="22dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="center_horizontal" android:src="@drawable/brevo_mark"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="8dp" android:text="BREVO MOBILE RP" android:textColor="#FFFFFFFF" android:textSize="19sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="3dp" android:text="Sign in or sign up to continue" android:textColor="#B3FFFFFF" android:textSize="12.5sp"/>
+        <Button android:id="@+id/auth_google_btn" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="18dp" android:background="@drawable/sp_btn_dark" android:text="G   Sign in with Google" android:textAllCaps="false" android:textColor="#FFFFFFFF" android:textSize="15sp" android:textStyle="bold"/>
+        <Button android:id="@+id/auth_guest_btn" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="10dp" android:background="@drawable/sp_btn_gold" android:text="▶   I am a Guest" android:textAllCaps="false" android:textColor="#FF1A1200" android:textSize="15sp" android:textStyle="bold"/>
+        <Button android:id="@+id/auth_email_btn" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="10dp" android:background="@drawable/sp_btn_dark" android:text="✉   Sign in with Email" android:textAllCaps="false" android:textColor="#FFFFFFFF" android:textSize="15sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="14dp" android:text="Login with game nickname - via Guest or Email. By entering the game, you agree to the Server Rules" android:textColor="#99FFFFFF" android:textSize="11sp"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

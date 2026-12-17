@@ -1,0 +1,42 @@
+{
+  "project_name": "Brevo Mobile RP",
+  "logo_url": "",
+  "background_url": "",
+  "urls": {
+    "cdn": "",
+    "donate": "",
+    "forum": "",
+    "support": "",
+    "vk": "",
+    "discord": "",
+    "privacy": ""
+  },
+  "servers": [
+    {
+      "name": "Brevo Mobile RP",
+      "ip": "188.127.241.74",
+      "port": 2924,
+      "x2": false,
+      "online": 0,
+      "maxonline": 100
+    }
+  ],
+  "news": [
+    {
+      "title": "Welcome to Brevo Mobile RP!",
+      "image": "",
+      "text": "Welcome to the Brevo Mobile RP server! Start your story, find a job, buy your first car and explore the city. Good luck, and enjoy the roleplay!",
+      "date": "2026-12-17"
+    }
+  ],
+  "cache": {
+    "enabled": false,
+    "api_url": "",
+    "files_url": ""
+  },
+  "version": {
+    "code": 217,
+    "name": "2.0.17",
+    "apk_url": ""
+  }
+}

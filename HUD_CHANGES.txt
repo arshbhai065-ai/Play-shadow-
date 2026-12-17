@@ -1,0 +1,12 @@
+v1.7.2 - in-game HUD restyled to match your mockup (image 2)
+- Left buttons (menu, backpack, phone) moved to the top-left column; radar sits to their right.
+- Radar ring is now green (was red), N is white.
+- Money pill ($ in green) and a separate weapon pill (icon + ammo) under the radar.
+- Chat: grey box removed, plain white text with shadow, shifted right of the radar.
+- Bottom-left: SP logo + divider + SHADOWPLAY / ROLEPLAY. Tapping it still opens /tab.
+  (Player name, ID, date and time are hidden there to match the mockup.)
+- Top-right camera / GPS / settings kept but without the dark capsule, semi-transparent.
+- Russian "ZELENAYA ZONA" and "Bezopasnaya zona" images replaced with English GREEN ZONE / Safe zone.
+Not changed: keyboard, game logic, all view ids. The "BRP x64" tag and the shield + zone text in your
+screenshot are drawn by the native game library, not by this source.
+Resources compile with aapt2 (0 errors). Not built or run on a device.

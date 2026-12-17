@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/city_map_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FF0B0617"
+    android:visibility="gone">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#FF2A1354"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+        <TextView
+            android:id="@+id/city_map_close"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:gravity="center"
+            android:text="\u2190"
+            android:textColor="#FFFFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:background="@drawable/sp_btn_dark"/>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:text="CITY MAP"
+            android:textColor="#FFFFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PING: 0"
+            android:textColor="#B3FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+        <ImageView
+            android:id="@+id/city_map_support"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="10dp"
+            android:padding="7dp"
+            android:src="@drawable/sp_hub_headset"
+            android:contentDescription="Support"/>
+        <ImageView
+            android:id="@+id/city_map_settings"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="10dp"
+            android:padding="7dp"
+            android:src="@drawable/sp_ic_settings"
+            android:contentDescription="Settings"/>
+        <ImageView
+            android:id="@+id/city_map_exit"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="10dp"
+            android:padding="7dp"
+            android:src="@drawable/sp_ic_exit"
+            android:contentDescription="Exit"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:padding="10dp">
+        <FrameLayout
+            android:id="@+id/city_map_frame"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.9">
+            <ImageView
+                android:id="@+id/city_map_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                android:src="@drawable/city_map_art"
+                android:contentDescription="City Map"/>
+            <TextView
+                android:id="@+id/city_map_marker"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:gravity="center"
+                android:text="\uD83D\uDCCD"
+                android:textSize="20sp"
+                android:visibility="gone"/>
+            <TextView
+                android:id="@+id/city_map_info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/sp_btn_dark"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:text="Tap an icon for its name, or tap the map to set a GPS mark"
+                android:textColor="#FFFFFFFF"
+                android:textSize="11.5sp"
+                android:textStyle="bold"/>
+        </FrameLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:orientation="vertical"
+            android:id="@+id/city_map_legend_panel"
+            android:background="@drawable/sp_card"
+            android:padding="12dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Legend"
+                android:textColor="#FFFFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:background="@drawable/sp_btn_dark"
+                android:padding="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="\uD83C\uDFE0  Vacant House" android:textColor="#FF2EE66B" android:textSize="12.5sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="\uD83C\uDFE0  Owned House" android:textColor="#FFFF5252" android:textSize="12.5sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="\u2696  Black Market" android:textColor="#FFFFFFFF" android:textSize="12.5sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="\uD83D\uDE97  TSS" android:textColor="#FFFFFFFF" android:textSize="12.5sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="\uD83D\uDEE1  SIS" android:textColor="#FFFFFFFF" android:textSize="12.5sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="\uD83D\uDEE1  Police" android:textColor="#FFFFFFFF" android:textSize="12.5sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="\u2764  Hospital" android:textColor="#FFFFFFFF" android:textSize="12.5sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="\uD83C\uDFDB  State Government" android:textColor="#FFFFFFFF" android:textSize="12.5sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="\uD83D\uDCFA  TV and Radio Company" android:textColor="#FFFFFFFF" android:textSize="12.5sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="\uD83C\uDF96  Military Unit" android:textColor="#FFFFFFFF" android:textSize="12.5sp"/>
+            <TextView
+                android:id="@+id/city_map_gps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center"
+                android:text="OPEN GPS  \u25B6"
+                android:textColor="#FFFFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:background="@drawable/sp_btn_green"
+                android:padding="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#FF14172F"
+                android:centerColor="#FF263B59"
+                android:endColor="#FF10182B" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/brevo_city_silhouette" />
+</layer-list>

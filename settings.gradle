@@ -1,0 +1,3 @@
+rootProject.name = 'Shadowplay Roleplay'
+
+include 'app'

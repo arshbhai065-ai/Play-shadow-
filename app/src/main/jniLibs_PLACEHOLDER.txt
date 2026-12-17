@@ -1,0 +1,2 @@
+COPY THE GAME LIBRARY FOLDERS HERE from the Brevo Mobile RP source archive
+(app/src/main/jniLibs/ - 23 .so files, needed to build the working APK)

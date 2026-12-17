@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="bottom"
+    android:id="@+id/main_fl_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <SurfaceView
+        android:id="@+id/main_sv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <FrameLayout
+        android:id="@+id/ui_layout"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <include layout="@layout/bhud_layout"/>
+        <include layout="@layout/bspeed_layout"/>
+        <include layout="@layout/hassle_tab"/>
+        <include layout="@layout/layout_city_map"/>
+        <include layout="@layout/layout_tablet"/>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,544 @@
+{
+ "art_w": 960,
+ "art_h": 592,
+ "calib": {
+  "px0": 105,
+  "py0": 365,
+  "x0": -2243,
+  "y0": 263,
+  "units_per_px": 5.95
+ },
+ "note": "world->map: px=px0+(x-x0)/s ; py=py0-(y-y0)/s . Estimated from town positions; use long-press Calibrate in the map screen to correct.",
+ "categories": [
+  {
+   "id": "police",
+   "name": "Police",
+   "icon": "👮",
+   "color": "#3B82F6"
+  },
+  {
+   "id": "sis",
+   "name": "SIS (FSB)",
+   "icon": "🛡",
+   "color": "#6366F1"
+  },
+  {
+   "id": "hospital",
+   "name": "Hospital",
+   "icon": "❤",
+   "color": "#EF4444"
+  },
+  {
+   "id": "gov",
+   "name": "State Government",
+   "icon": "🏛",
+   "color": "#A855F7"
+  },
+  {
+   "id": "military",
+   "name": "Military Unit",
+   "icon": "🎖",
+   "color": "#65A30D"
+  },
+  {
+   "id": "tv",
+   "name": "TV and Radio Company",
+   "icon": "📺",
+   "color": "#F97316"
+  },
+  {
+   "id": "bank",
+   "name": "Bank",
+   "icon": "🏦",
+   "color": "#10B981"
+  },
+  {
+   "id": "dealer",
+   "name": "Car Dealership",
+   "icon": "🚗",
+   "color": "#0EA5E9"
+  },
+  {
+   "id": "gang",
+   "name": "Criminal Syndicate",
+   "icon": "☠",
+   "color": "#B91C1C"
+  },
+  {
+   "id": "hotel",
+   "name": "Hotel",
+   "icon": "🏨",
+   "color": "#EC4899"
+  },
+  {
+   "id": "taxi",
+   "name": "Taxi Company",
+   "icon": "🚕",
+   "color": "#EAB308"
+  },
+  {
+   "id": "logistics",
+   "name": "Logistics Company",
+   "icon": "🚚",
+   "color": "#78716C"
+  },
+  {
+   "id": "tss",
+   "name": "Service Station (TSS)",
+   "icon": "🔧",
+   "color": "#14B8A6"
+  },
+  {
+   "id": "job",
+   "name": "Jobs",
+   "icon": "💼",
+   "color": "#F59E0B"
+  },
+  {
+   "id": "fun",
+   "name": "Entertainment",
+   "icon": "🎰",
+   "color": "#D946EF"
+  },
+  {
+   "id": "blackmarket",
+   "name": "Black Market",
+   "icon": "⚖",
+   "color": "#44403C"
+  },
+  {
+   "id": "public",
+   "name": "Public Places",
+   "icon": "📍",
+   "color": "#64748B"
+  },
+  {
+   "id": "spawn",
+   "name": "Spawn Point",
+   "icon": "🏁",
+   "color": "#22C55E"
+  }
+ ],
+ "points": [
+  {
+   "name": "Mine (starter job)",
+   "cat": "job",
+   "x": -1364,
+   "y": 2646
+  },
+  {
+   "name": "Sawmill (job)",
+   "cat": "job",
+   "x": -1043,
+   "y": -2463
+  },
+  {
+   "name": "Plant (job)",
+   "cat": "job",
+   "x": 2337,
+   "y": 2015
+  },
+  {
+   "name": "Bus Depot (bus driver job)",
+   "cat": "job",
+   "x": -484,
+   "y": 880
+  },
+  {
+   "name": "Snow Blower Job - Arzamas",
+   "cat": "job",
+   "x": 780,
+   "y": 752
+  },
+  {
+   "name": "Snow Blower Job - Yuzhny",
+   "cat": "job",
+   "x": 2574,
+   "y": -2081
+  },
+  {
+   "name": "Snow Blower Job - Batyrevo",
+   "cat": "job",
+   "x": 1757,
+   "y": 2242
+  },
+  {
+   "name": "Snow Blower Job - Edovo",
+   "cat": "job",
+   "x": -2483,
+   "y": 2787
+  },
+  {
+   "name": "Snow Blower Job - Lytkarino",
+   "cat": "job",
+   "x": -2243,
+   "y": 263
+  },
+  {
+   "name": "Garbage Collector Job",
+   "cat": "job",
+   "x": -2231,
+   "y": 258
+  },
+  {
+   "name": "Fishing Job",
+   "cat": "job",
+   "x": -1127,
+   "y": 2287
+  },
+  {
+   "name": "Greenhouse",
+   "cat": "job",
+   "x": 1210,
+   "y": -571
+  },
+  {
+   "name": "Fire Department Job",
+   "cat": "job",
+   "x": -433,
+   "y": 1025
+  },
+  {
+   "name": "Hunting Shop",
+   "cat": "job",
+   "x": -1500,
+   "y": -2229
+  },
+  {
+   "name": "Black Market (hunting)",
+   "cat": "blackmarket",
+   "x": -1639,
+   "y": -2108
+  },
+  {
+   "name": "Driving School",
+   "cat": "public",
+   "x": -507,
+   "y": 21
+  },
+  {
+   "name": "Casino",
+   "cat": "fun",
+   "x": -111,
+   "y": 980
+  },
+  {
+   "name": "Moscow",
+   "cat": "public",
+   "x": -246,
+   "y": 90
+  },
+  {
+   "name": "Moscow Apartments",
+   "cat": "public",
+   "x": -117,
+   "y": -140
+  },
+  {
+   "name": "Law Office",
+   "cat": "gov",
+   "x": -69,
+   "y": 864
+  },
+  {
+   "name": "Parking Lot",
+   "cat": "public",
+   "x": 2219,
+   "y": -1960
+  },
+  {
+   "name": "Parking Lot",
+   "cat": "public",
+   "x": -425,
+   "y": 680
+  },
+  {
+   "name": "Realtor Office",
+   "cat": "public",
+   "x": 2197,
+   "y": -2279
+  },
+  {
+   "name": "Forest Cafe",
+   "cat": "fun",
+   "x": 1137,
+   "y": 815
+  },
+  {
+   "name": "Classic Race Track",
+   "cat": "fun",
+   "x": -1509,
+   "y": 1608
+  },
+  {
+   "name": "New Year Race Track",
+   "cat": "fun",
+   "x": 576,
+   "y": 2596
+  },
+  {
+   "name": "New Year Event - Square",
+   "cat": "fun",
+   "x": 953,
+   "y": 974
+  },
+  {
+   "name": "New Year Event - Ice Rink",
+   "cat": "fun",
+   "x": 1083,
+   "y": 829
+  },
+  {
+   "name": "New Year Event - Santa",
+   "cat": "fun",
+   "x": 1199,
+   "y": 888
+  },
+  {
+   "name": "New Year Event - Fir Tree",
+   "cat": "fun",
+   "x": 1148,
+   "y": 884
+  },
+  {
+   "name": "Military Enlistment Office",
+   "cat": "gov",
+   "x": 1897,
+   "y": 2298
+  },
+  {
+   "name": "SIS (FSB) Headquarters",
+   "cat": "sis",
+   "x": 525,
+   "y": 329
+  },
+  {
+   "name": "Police Station - Arzamas",
+   "cat": "police",
+   "x": 142,
+   "y": 1265
+  },
+  {
+   "name": "Police Station - Yuzhny",
+   "cat": "police",
+   "x": 2575,
+   "y": -2416
+  },
+  {
+   "name": "Hospital - Arzamas",
+   "cat": "hospital",
+   "x": 405,
+   "y": 1762
+  },
+  {
+   "name": "Hospital - Yuzhny",
+   "cat": "hospital",
+   "x": 2113,
+   "y": -2386
+  },
+  {
+   "name": "TV and Radio Company - Arzamas",
+   "cat": "tv",
+   "x": -317,
+   "y": 827
+  },
+  {
+   "name": "TV and Radio Company - Yuzhny",
+   "cat": "tv",
+   "x": 2126,
+   "y": -1953
+  },
+  {
+   "name": "Military Unit",
+   "cat": "military",
+   "x": 1900,
+   "y": 1731
+  },
+  {
+   "name": "Bank - Arzamas",
+   "cat": "bank",
+   "x": 357,
+   "y": 1367
+  },
+  {
+   "name": "Bank - Yuzhny",
+   "cat": "bank",
+   "x": 2376,
+   "y": -2143
+  },
+  {
+   "name": "Bank - Batyrevo",
+   "cat": "bank",
+   "x": 1850,
+   "y": 2041
+  },
+  {
+   "name": "Car Dealership 1",
+   "cat": "dealer",
+   "x": 430,
+   "y": 1174
+  },
+  {
+   "name": "Car Dealership 2",
+   "cat": "dealer",
+   "x": 456,
+   "y": 2200
+  },
+  {
+   "name": "Car Dealership 3",
+   "cat": "dealer",
+   "x": 2323,
+   "y": -1804
+  },
+  {
+   "name": "Car Dealership 4",
+   "cat": "dealer",
+   "x": 1799,
+   "y": -2277
+  },
+  {
+   "name": "Criminal Syndicate 1",
+   "cat": "gang",
+   "x": 2417,
+   "y": -1926
+  },
+  {
+   "name": "Criminal Syndicate 2",
+   "cat": "gang",
+   "x": -286,
+   "y": 514
+  },
+  {
+   "name": "Criminal Syndicate 3",
+   "cat": "gang",
+   "x": 1800,
+   "y": 2200
+  },
+  {
+   "name": "Hotel 1",
+   "cat": "hotel",
+   "x": 189,
+   "y": 488
+  },
+  {
+   "name": "Hotel 2",
+   "cat": "hotel",
+   "x": -224,
+   "y": 101
+  },
+  {
+   "name": "Hotel 3",
+   "cat": "hotel",
+   "x": -2475,
+   "y": 2907
+  },
+  {
+   "name": "Hotel 4",
+   "cat": "hotel",
+   "x": 2085,
+   "y": -2284
+  },
+  {
+   "name": "Taxi - Yandex",
+   "cat": "taxi",
+   "x": 418,
+   "y": 598
+  },
+  {
+   "name": "Taxi - Uber",
+   "cat": "taxi",
+   "x": 2431,
+   "y": -1710
+  },
+  {
+   "name": "Taxi - City",
+   "cat": "taxi",
+   "x": 1756,
+   "y": 2477
+  },
+  {
+   "name": "Logistics Company 1",
+   "cat": "logistics",
+   "x": 2199,
+   "y": -875
+  },
+  {
+   "name": "Logistics Company 2",
+   "cat": "logistics",
+   "x": 1847,
+   "y": 2905
+  },
+  {
+   "name": "Logistics Company 3",
+   "cat": "logistics",
+   "x": -2499,
+   "y": -77
+  },
+  {
+   "name": "Service Station (TSS) 1",
+   "cat": "tss",
+   "x": 2055,
+   "y": 1887
+  },
+  {
+   "name": "Service Station (TSS) 2",
+   "cat": "tss",
+   "x": 2122,
+   "y": -1830
+  },
+  {
+   "name": "Service Station (TSS) 3",
+   "cat": "tss",
+   "x": 398,
+   "y": 796
+  },
+  {
+   "name": "Oil Refinery (job)",
+   "cat": "job",
+   "x": -2164,
+   "y": -2651
+  },
+  {
+   "name": "Spawn Point 1",
+   "cat": "spawn",
+   "x": 1825,
+   "y": 2525
+  },
+  {
+   "name": "Spawn Point 2",
+   "cat": "spawn",
+   "x": 2722,
+   "y": -2447
+  },
+  {
+   "name": "Spawn Point 3",
+   "cat": "spawn",
+   "x": -489,
+   "y": 910
+  },
+  {
+   "name": "Spawn Point 4",
+   "cat": "spawn",
+   "x": -2459,
+   "y": 2839
+  },
+  {
+   "name": "Spawn Point 5",
+   "cat": "spawn",
+   "x": 2501,
+   "y": -2126
+  },
+  {
+   "name": "Spawn Point 6",
+   "cat": "spawn",
+   "x": -42,
+   "y": 923
+  },
+  {
+   "name": "Spawn Point 7",
+   "cat": "spawn",
+   "x": -491,
+   "y": 917
+  }
+ ]
+}
